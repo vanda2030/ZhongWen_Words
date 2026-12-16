@@ -8,8 +8,7 @@
 index.html              ← ទំព័រសំបក (បើក Apps Script ពេញអេក្រង់ + splash logo)
 manifest.webmanifest    ← ឈ្មោះ app, ពណ៌, icon
 sw.js                   ← service worker (cache តែសំបក)
-icons/                  ← logo.svg, icon-192/512.png, maskable, apple-touch-icon, favicon
-apps-script/            ← Code.gs និង Index.html (កូដរបស់ Apps Script សម្រាប់បម្រុងទុក)
+*.png, logo.svg         ← icon ទាំងអស់ (192/512, maskable, apple-touch-icon, favicon) នៅក្នុង root
 .nojekyll
 ```
 
